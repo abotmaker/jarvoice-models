@@ -1,0 +1,63 @@
+{
+  "bundle_id": "fluid-speech-pro-q4-v1",
+  "format_version": 1,
+  "license": "CC-BY-4.0",
+  "upstream": "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro-onnx",
+  "total_bytes": 486344615,
+  "files": [
+    {
+      "name": "encoder.clean.q4b32.weights.bin",
+      "size": 426852352,
+      "sha256": "3ee3664ef3650d754f5f98f6e5ffdb662730faa3083921df914a6a01828203a1",
+      "role": "Shared 4-bit block-32 Clean Mode encoder weights (all 3 graphs)"
+    },
+    {
+      "name": "encoder-model.clean.int8.onnx",
+      "size": 976985,
+      "sha256": "8499b74fa507b2a7be7a808e83cc87c1b803941346864ad2f1c27e21002c74e2",
+      "role": "Dynamic-length Clean Mode encoder (sherpa-onnx CPU fallback)"
+    },
+    {
+      "name": "encoder.clean.q4b32.static1001.clean.onnx",
+      "size": 413832,
+      "sha256": "defa01ce027bdc5b423434acdfe1554e45f9c2741260ac7ec347dccfcd4cd561",
+      "role": "Static T=1001 Clean Mode encoder (Hexagon HTP primary bucket)"
+    },
+    {
+      "name": "encoder.clean.q4b32.static601.clean.onnx",
+      "size": 413831,
+      "sha256": "1063f6f89105e5120e72fddaef287991c25c432195641ffc5c9375af4d6d37e5",
+      "role": "Static T=601 Clean Mode encoder (Hexagon HTP short bucket)"
+    },
+    {
+      "name": "decoder.clean.i8.bin",
+      "size": 17081616,
+      "sha256": "bcbf08f1a3a40a664f38f0420f0dd421660172ff7982ffcd5e9ba739dc753cd3",
+      "role": "Pure C++ ARMv8.2 NEON INT8 LSTM decoder (Hexagon HTP path)"
+    },
+    {
+      "name": "joiner.clean.split_i8.bin",
+      "size": 6387524,
+      "sha256": "ad8e58542ba6f514a5aeceffa37eb0ab00cf80521f4c0fafc40c212ebcee2531",
+      "role": "Pure C++ ARMv8.2 NEON INT8 Split-Joiner (Hexagon HTP path)"
+    },
+    {
+      "name": "decoder.clean.int8.onnx",
+      "size": 27575524,
+      "sha256": "b5573b1cd7e4f8cd7480d6f853787cf13d0db0b6b0da2226f89e26c95fd9765a",
+      "role": "Self-contained INT8 LSTM decoder (sherpa-onnx CPU fallback)"
+    },
+    {
+      "name": "joiner.clean.int8.onnx",
+      "size": 6549012,
+      "sha256": "fc0bb9efae9100ae6e28158e87ef451138834c0dcaa963e8edd1baa2230ea810",
+      "role": "Self-contained Clean Mode joiner (sherpa-onnx CPU fallback)"
+    },
+    {
+      "name": "vocab.txt",
+      "size": 93939,
+      "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d",
+      "role": "SentencePiece vocabulary (8,193 tokens)"
+    }
+  ]
+}
